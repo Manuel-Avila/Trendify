@@ -1,0 +1,3 @@
+# Trendify
+
+## By: Manuel Avila

@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  --breakpoint-xs: 450px;
+  --color-primary-red: #e7000b;
+}
+
+#root {
+  @apply min-h-screen flex flex-col bg-gray-200;
+}
+
+.hamburguer-link {
+  @apply w-full hover:bg-gray-100 text-start;
+}
+
+.product-card-icon {
+  @apply hover:scale-110 transition;
+}
+
+.button {
+  @apply rounded-2xl cursor-pointer hover:-translate-y-1 transition;
+}
+
+.red-button {
+  @apply p-2 bg-primary-red text-white hover:brightness-110;
+}
+
+.red-outline-button {
+  @apply p-2 border border-primary-red text-primary-red hover:bg-primary-red hover:text-white;
+}
+
+.scroll-custom::-webkit-scrollbar {
+  width: 8px;
+}
+
+.scroll-custom::-webkit-scrollbar-thumb {
+  background-color: #e7000c44;
+  border-radius: 9999px;
+}
+
+.scroll-custom::-webkit-scrollbar-track {
+  background: #e5e7eb;
+}
